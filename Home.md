@@ -69,7 +69,7 @@ import TelegramBot from 'node-telegram-bot-api'
 
 const bot = new TelegramBot(<botToken>)
 
-bot.sendImage('-100214213', imageStream, { caption: 'Shadows house - Episdoe 20' })
+bot.sendImage('-00000000', imageStream, { caption: 'Shadows house - Episdoe 20' })
 // Promise unknown
 ```
 
