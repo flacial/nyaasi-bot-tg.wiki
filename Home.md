@@ -1,5 +1,5 @@
 # Introduction
-My friends and I always use nyaa.si to get the latest animes releases. Opening nyaa.si every while and then to look for the latest releases is hard and consumes a lot of energy (yes, we're lazy). The bot sends releases every 5 minutes on our [telegram channel](https://t.me/anime_nyaasi_releases) with the release's name, data, quality, episode, and category.
+My friends and I always use nyaa.si to get the latest anime releases. Opening nyaa.si every while and then to look for the latest releases is hard and consumes a lot of energy (yes, we're lazy). The bot sends releases every 5 minutes on our [telegram channel](https://t.me/anime_nyaasi_releases) with the release's name, data, quality, episode, and category.
 
 # Architecture & Research
 
@@ -7,12 +7,10 @@ The diagram below shows the general flow of the bot:
 
 - cron-job sends a request to Heroku every 5 minutes
 - Heroku get a response and run the bot
-- Bot fetch nyassi RSS
+- Bot fetch nyaa.si RSS
 - The feed gets formatted
 - Update the hashes table
 - Send to telegram
-
-![[nyaasi-bot.drawio.png]]
 
 ## Relevant documentation
 
