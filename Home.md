@@ -1,5 +1,5 @@
 # Introduction
-My friends and I always use nyaa.si to get the latest anime releases. Opening nyaa.si every while and then to look for the latest releases is hard and consumes a lot of energy (yes, we're lazy). The bot sends releases every 5 minutes on our [telegram channel](https://t.me/anime_nyaasi_releases) with the release's name, data, quality, episode, and category.
+My friends and I always use nyaa.si to get the latest anime releases. Opening nyaa.si every while to look for the latest releases is hard and consumes a lot of energy (yes, we're lazy). The bot sends releases every 5 minutes on our [telegram channel](https://t.me/anime_nyaasi_releases) with the release's name, data, quality, episode, and category.
 
 # Architecture & Research
 
@@ -36,7 +36,7 @@ For this, we'll be using [cron-job](https://cron-job.org/en/) to send a request 
 
 ## Fetch nyaasi RSS
 
-Use the [RSS-parser](https://www.npmjs.com/package/rss-parser) package to send a reequest and parse it. 
+Use the [RSS-parser](https://www.npmjs.com/package/rss-parser) package to send a request and parse it. 
 
 Example code:
 
