@@ -12,6 +12,8 @@ The diagram below shows the general flow of the bot:
 - Update the hashes table
 - Send to telegram
 
+🐱  _nyaasi cat ate the diagram_ 
+
 ## Relevant documentation
 
 ### Endpoints 
